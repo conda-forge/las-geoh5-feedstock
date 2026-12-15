@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: las-geoh5
-  version: "0.3.2"
+  version: "0.3.4"
   python_min: '3.10'
   module_name: ${{ name|lower|replace("-", "_") }}
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/MiraGeoscience/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: b417ccfe9c025ce0ac9590753204c86192948bef27852c81a0087bb02e151771
+  sha256: ed91b743646c4ad1be08cacb48030651272967d19a85c640221a69b3c92029d6
 
 build:
   number: 0
